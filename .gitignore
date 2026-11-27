@@ -1,0 +1,30 @@
+# Build output
+bin/
+obj/
+publish/
+*.exe
+*.sha256.txt
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+
+# Local runtime data (profiles, scans, logs) — never commit
+NetworkManagerData/
+*.bak
+*.corrupt-*
+Logs/
+
+# Local backups / signing
+_backup*/
+*.pfx
+*.p12
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
